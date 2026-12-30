@@ -40,6 +40,10 @@ Open this folder in VS Code. Use Node 20 or later. The prebuilt editor works ind
 
 The build uses React 18, esbuild, Tailwind, Lucide, Mediabunny, gifenc and a store-only PNG archive writer. Fontsource packages are optional. The supplied offline build uses local fonts and system fallbacks, which can change line wrapping between machines. Recheck titles before sending an export.
 
+## Deploy to Vercel
+
+`vercel.json` builds the static editor into `dist/`. Run `vercel --prod` from the project folder to deploy it. Direct OpenAI requests through `server.cjs` are a local-server feature and are not included in the static Vercel deployment.
+
 ## Regression checks
 
 With desktop Chrome installed, run npm install --no-save playwright and npm test. Tests launch isolated Chrome profiles against the standalone build. Output samples go into test-results/. They exercise the supplied project, library panels, automatic edit, file import, duplicate after redo, overlapping audio, assistant decisions, playback, stepping, persistence, export cancellation, short MP4, WebM, GIF and PNG renders and missing media handling.
