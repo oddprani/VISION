@@ -1,0 +1,997 @@
+{
+ "vision": 1,
+ "savedAt": "2026-12-29T10:53:49.912Z",
+ "project": {
+  "id": "pkslnq3d",
+  "name": "MASAL AI - The second call",
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "bg": "#6A0830",
+  "brandId": "masal",
+  "brand": {
+   "id": "masal",
+   "name": "MASAL AI",
+   "primary": "#9A0E43",
+   "accent": "#FFFFFF",
+   "light": "#FFFFFF",
+   "head": "Open Sans",
+   "body": "Inter",
+   "caption": "clean",
+   "wordmark": "MASAL AI",
+   "intro": "logo",
+   "outro": "cta",
+   "cta": "Book a demo",
+   "safe": "reels",
+   "watermark": true,
+   "logo": null,
+   "preset": true
+  },
+  "tracks": [
+   {
+    "id": "t8zim08f",
+    "type": "text",
+    "name": "Text 3"
+   },
+   {
+    "id": "T1",
+    "type": "text",
+    "name": "Captions"
+   },
+   {
+    "id": "T2",
+    "type": "text",
+    "name": "Titles"
+   },
+   {
+    "id": "M1",
+    "type": "motion",
+    "name": "Motion"
+   },
+   {
+    "id": "FX",
+    "type": "adjust",
+    "name": "Adjust"
+   },
+   {
+    "id": "V2",
+    "type": "video",
+    "name": "Video 2"
+   },
+   {
+    "id": "V1",
+    "type": "video",
+    "name": "Video 1"
+   },
+   {
+    "id": "A1",
+    "type": "audio",
+    "name": "Voice"
+   },
+   {
+    "id": "A2",
+    "type": "audio",
+    "name": "Music"
+   },
+   {
+    "id": "A3",
+    "type": "audio",
+    "name": "SFX"
+   },
+   {
+    "id": "to1av3pd",
+    "type": "audio",
+    "name": "SFX 2"
+   }
+  ],
+  "clips": [
+   {
+    "id": "cqpett0o",
+    "type": "video",
+    "name": "Evening call list",
+    "mediaId": "file:shot1.mp4",
+    "start": 0,
+    "dur": 1.6333,
+    "in": 0,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "volume": 100,
+    "fit": "cover",
+    "track": "V1"
+   },
+   {
+    "id": "cihvrqas",
+    "type": "video",
+    "name": "Call list close-up",
+    "mediaId": "file:shot2.mp4",
+    "start": 3.3,
+    "dur": 2.7,
+    "in": 0,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "volume": 100,
+    "fit": "cover",
+    "trans": {
+     "type": "fade",
+     "dur": 0.3
+    },
+    "track": "V1"
+   },
+   {
+    "id": "ce1vb986",
+    "type": "graphic",
+    "name": "Turn card",
+    "g": "solid",
+    "start": 6,
+    "dur": 1.35,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "p": {
+     "c1": "#B3154F",
+     "c2": "#4D0720",
+     "c3": "#fff"
+    },
+    "track": "V1"
+   },
+   {
+    "id": "cy99jzrb",
+    "type": "video",
+    "name": "Masal AI on a call",
+    "mediaId": "file:shot3.mp4",
+    "start": 7.35,
+    "dur": 4.75,
+    "in": 0,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "volume": 100,
+    "fit": "cover",
+    "trans": {
+     "type": "zoom",
+     "dur": 0.45
+    },
+    "track": "V1"
+   },
+   {
+    "id": "c4cwi8xh",
+    "type": "video",
+    "name": "Morning, qualified leads",
+    "mediaId": "file:shot4.mp4",
+    "start": 12.1,
+    "dur": 3.7,
+    "in": 0,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "volume": 100,
+    "fit": "cover",
+    "trans": {
+     "type": "fade",
+     "dur": 0.45
+    },
+    "track": "V1"
+   },
+   {
+    "id": "cov2pqd9",
+    "type": "graphic",
+    "name": "End card",
+    "g": "solid",
+    "start": 15.8,
+    "dur": 3.7,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "p": {
+     "c1": "#B3154F",
+     "c2": "#4D0720",
+     "c3": "#fff"
+    },
+    "trans": {
+     "type": "slideU",
+     "dur": 0.5
+    },
+    "track": "V1"
+   },
+   {
+    "id": "c28osicm",
+    "type": "text",
+    "name": "New lead. No answer.",
+    "start": 0.25,
+    "dur": 2.85,
+    "x": 0,
+    "y": -600,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "New lead.\nNo answer.",
+    "font": "@head",
+    "size": 112,
+    "weight": 800,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "words",
+     "out": "fade",
+     "inD": 0.6,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": {
+     "on": true,
+     "color": "#000000",
+     "op": 70,
+     "blur": 36,
+     "x": 0,
+     "y": 6
+    },
+    "track": "T2"
+   },
+   {
+    "id": "c8sw8giq",
+    "type": "text",
+    "name": "Try again.",
+    "start": 3.5,
+    "dur": 1.15,
+    "x": 0,
+    "y": -640,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "Try again.",
+    "font": "@head",
+    "size": 104,
+    "weight": 800,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "words",
+     "out": "fade",
+     "inD": 0.6,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": {
+     "on": true,
+     "color": "#000000",
+     "op": 70,
+     "blur": 36,
+     "x": 0,
+     "y": 6
+    },
+    "track": "T2"
+   },
+   {
+    "id": "cclq81l4",
+    "type": "text",
+    "name": "Still busy.",
+    "start": 4.7,
+    "dur": 1.2,
+    "x": 0,
+    "y": -640,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "Still busy.",
+    "font": "@head",
+    "size": 104,
+    "weight": 800,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "words",
+     "out": "fade",
+     "inD": 0.6,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": {
+     "on": true,
+     "color": "#000000",
+     "op": 70,
+     "blur": 36,
+     "x": 0,
+     "y": 6
+    },
+    "track": "T2"
+   },
+   {
+    "id": "cboubfvy",
+    "type": "text",
+    "name": "Meet MASAL AI.",
+    "start": 6.05,
+    "dur": 1.3,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "Meet\nMASAL AI.",
+    "font": "@head",
+    "size": 132,
+    "weight": 800,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "words",
+     "out": "none",
+     "inD": 0.45,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": null,
+    "track": "T2"
+   },
+   {
+    "id": "c20gtlk0",
+    "type": "text",
+    "name": "It asks about budget and location.",
+    "start": 9.75,
+    "dur": 2.1,
+    "x": 0,
+    "y": 322,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "It asks about budget\nand location.",
+    "font": "@head",
+    "size": 60,
+    "weight": 800,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "words",
+     "out": "fade",
+     "inD": 0.6,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": null,
+    "track": "T2"
+   },
+   {
+    "id": "ceicyvdg",
+    "type": "text",
+    "name": "You see who\u00e2\u20ac\u2122s ready for a site visit.",
+    "start": 12.45,
+    "dur": 3.2,
+    "x": 0,
+    "y": -640,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "You see who\u00e2\u20ac\u2122s ready\nfor a site visit.",
+    "font": "@head",
+    "size": 80,
+    "weight": 800,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 92,
+    "anim": {
+     "in": "rise",
+     "out": "fade",
+     "inD": 0.45,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": null,
+    "box": "@primary",
+    "boxLines": true,
+    "boxR": 16,
+    "pad": 28,
+    "track": "T2"
+   },
+   {
+    "id": "crkzofdl",
+    "type": "text",
+    "name": "Disclosure",
+    "start": 7.9,
+    "dur": 4,
+    "x": 0,
+    "y": -748,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 80,
+    "text": "Sample call",
+    "font": "@body",
+    "size": 30,
+    "weight": 500,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "fade",
+     "out": "fade",
+     "inD": 0.3,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": {
+     "on": true,
+     "color": "#000000",
+     "op": 70,
+     "blur": 36,
+     "x": 0,
+     "y": 6
+    },
+    "track": "t8zim08f"
+   },
+   {
+    "id": "c9kg70j5",
+    "type": "text",
+    "name": "Disclosure 2",
+    "start": 12.7,
+    "dur": 2.9,
+    "x": 0,
+    "y": -775,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "Sample data",
+    "font": "@body",
+    "size": 30,
+    "weight": 600,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "fade",
+     "out": "fade",
+     "inD": 0.3,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": {
+     "on": true,
+     "color": "#000000",
+     "op": 70,
+     "blur": 36,
+     "x": 0,
+     "y": 6
+    },
+    "track": "t8zim08f"
+   },
+   {
+    "id": "cgbo22p5",
+    "type": "image",
+    "name": "Masal logo",
+    "mediaId": "file:logo.svg",
+    "start": 16.05,
+    "dur": 3.45,
+    "in": 0,
+    "x": 0,
+    "y": -250,
+    "scale": 78,
+    "rotation": 0,
+    "opacity": 100,
+    "volume": 100,
+    "fit": "contain",
+    "anim": {
+     "in": "pop",
+     "out": "none",
+     "inD": 0.5,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "track": "V2"
+   },
+   {
+    "id": "ctob2v6u",
+    "type": "text",
+    "name": "AI follow-ups for real estate teams",
+    "start": 16.45,
+    "dur": 3.05,
+    "x": 0,
+    "y": 20,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "text": "AI follow-ups for\nreal estate teams",
+    "font": "@head",
+    "size": 72,
+    "weight": 600,
+    "color": "#FFFFFF",
+    "align": "center",
+    "lh": 1.04,
+    "maxW": 86,
+    "anim": {
+     "in": "rise",
+     "out": "none",
+     "inD": 0.5,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "shadow": null,
+    "track": "T2"
+   },
+   {
+    "id": "cx6s7cfi",
+    "type": "comp",
+    "name": "Book a demo",
+    "start": 16.8,
+    "dur": 2.7,
+    "x": 0,
+    "y": 290,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "cw": 1080,
+    "ch": 220,
+    "layers": [
+     {
+      "id": "cnk7u4mu",
+      "type": "text",
+      "name": "Book a demo",
+      "start": 0,
+      "dur": 3,
+      "x": 0,
+      "y": 0,
+      "scale": 100,
+      "rotation": 0,
+      "opacity": 100,
+      "text": "Book a demo",
+      "font": "@head",
+      "size": 64,
+      "weight": 700,
+      "color": "#9A0E43",
+      "align": "center",
+      "lh": 1.1,
+      "maxW": 86,
+      "anim": {
+       "in": "none",
+       "out": "none"
+      }
+     },
+     {
+      "id": "c92umhng",
+      "type": "shape",
+      "name": "rect",
+      "shape": "rect",
+      "start": 0,
+      "dur": 3,
+      "x": 0,
+      "y": 0,
+      "scale": 100,
+      "rotation": 0,
+      "opacity": 100,
+      "w": 620,
+      "h": 150,
+      "color": "#FFFFFF",
+      "r": 75,
+      "anim": {
+       "in": "none",
+       "out": "none"
+      }
+     }
+    ],
+    "anim": {
+     "in": "pop",
+     "out": "none",
+     "inD": 0.5,
+     "outD": 0.25,
+     "ease": "out"
+    },
+    "kf": {
+     "scale": [
+      {
+       "t": 0,
+       "v": 100
+      },
+      {
+       "t": 1.1,
+       "v": 100,
+       "e": "inOut"
+      },
+      {
+       "t": 1.35,
+       "v": 106,
+       "e": "inOut"
+      },
+      {
+       "t": 1.6,
+       "v": 100
+      }
+     ]
+    },
+    "track": "M1"
+   },
+   {
+    "id": "ctjlh1tr",
+    "type": "adjust",
+    "name": "Film finish",
+    "start": 0,
+    "dur": 6,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "vignette": 26,
+    "grain": 14,
+    "track": "FX"
+   },
+   {
+    "id": "c2wcej93",
+    "type": "adjust",
+    "name": "Film finish",
+    "start": 7.35,
+    "dur": 8.45,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "vignette": 22,
+    "grain": 12,
+    "track": "FX"
+   },
+   {
+    "id": "ckfbp1lb",
+    "type": "audio",
+    "name": "drive",
+    "mediaId": "music:drive",
+    "start": 0,
+    "dur": 6.05,
+    "in": 0,
+    "volume": 62,
+    "role": "music",
+    "fadeIn": 0.3,
+    "fadeOut": 0.25,
+    "track": "A2"
+   },
+   {
+    "id": "cjjw6xf3",
+    "type": "audio",
+    "name": "uplift",
+    "mediaId": "music:uplift",
+    "start": 6.05,
+    "dur": 13.45,
+    "in": 0,
+    "volume": 66,
+    "role": "music",
+    "fadeOut": 1.6,
+    "track": "A2"
+   },
+   {
+    "id": "cz0zhrkj",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 0.21,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 38,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c7xyfo8f",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 0.736,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 42,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c0h3v002",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 1.262,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 46,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "ce4j07zs",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 1.788,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 50,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "cnvc2i3o",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 2.314,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 54,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "chdtwnws",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 2.84,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 58,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "cwi5r5ja",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 3.366,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 62,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c92b5nl6",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 3.892,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 66,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "cu3lj47u",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 4.418,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 70,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "czrwiu3n",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 4.944,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 74,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c6uk0ca0",
+    "type": "audio",
+    "name": "tick",
+    "mediaId": "sfx:tick",
+    "start": 5.47,
+    "dur": 0.07,
+    "in": 0,
+    "volume": 78,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "ckziru0h",
+    "type": "audio",
+    "name": "riser",
+    "mediaId": "sfx:riser",
+    "start": 4.6,
+    "dur": 1.4,
+    "in": 0,
+    "volume": 60,
+    "role": "sfx",
+    "track": "to1av3pd"
+   },
+   {
+    "id": "cfjgml17",
+    "type": "audio",
+    "name": "impact",
+    "mediaId": "sfx:impact",
+    "start": 6.02,
+    "dur": 1.1,
+    "in": 0,
+    "volume": 85,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "cfgwbmf4",
+    "type": "audio",
+    "name": "whoosh",
+    "mediaId": "sfx:whoosh",
+    "start": 7.15,
+    "dur": 0.55,
+    "in": 0,
+    "volume": 60,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c0gl2xtq",
+    "type": "audio",
+    "name": "pop",
+    "mediaId": "sfx:pop",
+    "start": 8.25,
+    "dur": 0.16,
+    "in": 0,
+    "volume": 50,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "cnkmsrgi",
+    "type": "audio",
+    "name": "pop",
+    "mediaId": "sfx:pop",
+    "start": 9.35,
+    "dur": 0.16,
+    "in": 0,
+    "volume": 50,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c6lyhub3",
+    "type": "audio",
+    "name": "pop",
+    "mediaId": "sfx:pop",
+    "start": 10.45,
+    "dur": 0.16,
+    "in": 0,
+    "volume": 50,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c403mp8a",
+    "type": "audio",
+    "name": "ding",
+    "mediaId": "sfx:ding",
+    "start": 10.75,
+    "dur": 1.2,
+    "in": 0,
+    "volume": 42,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "cr3efdh5",
+    "type": "audio",
+    "name": "whoosh",
+    "mediaId": "sfx:whoosh",
+    "start": 11.95,
+    "dur": 0.55,
+    "in": 0,
+    "volume": 40,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "ctmy4opy",
+    "type": "audio",
+    "name": "whoosh",
+    "mediaId": "sfx:whoosh",
+    "start": 15.65,
+    "dur": 0.55,
+    "in": 0,
+    "volume": 55,
+    "role": "sfx",
+    "track": "A3"
+   },
+   {
+    "id": "c6i98yet",
+    "type": "audio",
+    "name": "impact",
+    "mediaId": "sfx:impact",
+    "start": 16.05,
+    "dur": 1.1,
+    "in": 0,
+    "volume": 45,
+    "role": "sfx",
+    "track": "to1av3pd"
+   },
+   {
+    "id": "c5l0hbs3",
+    "type": "video",
+    "name": "Evening call list",
+    "mediaId": "file:shot1.mp4",
+    "start": 1.6333,
+    "dur": 1.6667,
+    "in": 1.6333333333333333,
+    "x": 0,
+    "y": 0,
+    "scale": 100,
+    "rotation": 0,
+    "opacity": 100,
+    "volume": 100,
+    "fit": "cover",
+    "track": "V1",
+    "kf": {
+     "scale": [
+      {
+       "t": 0,
+       "v": 100
+      },
+      {
+       "t": 1.6667,
+       "v": 111,
+       "e": "inOut"
+      }
+     ]
+    }
+   }
+  ],
+  "markers": [
+   {
+    "id": "k0",
+    "t": 0,
+    "label": "Problem"
+   },
+   {
+    "id": "k1",
+    "t": 6,
+    "label": "Turn"
+   },
+   {
+    "id": "k2",
+    "t": 7.35,
+    "label": "Masal AI"
+   },
+   {
+    "id": "k3",
+    "t": 12.1,
+    "label": "Result"
+   },
+   {
+    "id": "k4",
+    "t": 15.8,
+    "label": "End card"
+   }
+  ],
+  "created": 1798540321193,
+  "updated": 1798541627894,
+  "duration": 19.5,
+  "thumbAt": 1798541627940
+ }
+}

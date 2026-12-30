@@ -1,0 +1,27 @@
+{
+  "name": "vision",
+  "version": "1.2.0",
+  "private": true,
+  "description": "VISION video studio for IQOL Technologies",
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node server.cjs",
+    "test": "node tests/offline.cjs && node tests/pipeline.cjs && node tests/multi.cjs && node tests/gpt.cjs && node tests/openai.cjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "1.96.0",
+    "mediabunny": "1.66.8",
+    "esbuild": "0.28.1",
+    "tailwindcss": "3.4.19",
+    "gifenc": "1.0.3"
+  },
+  "optionalDependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/open-sans": "^6.0.1",
+    "@fontsource-variable/outfit": "^6.0.0",
+    "@fontsource/bebas-neue": "^6.0.0",
+    "@fontsource/playfair-display": "^6.0.1"
+  }
+}

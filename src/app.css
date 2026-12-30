@@ -1,0 +1,31 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;src:url(fonts/inter-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Outfit;src:url(fonts/outfit.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Open Sans';src:url(fonts/opensans.woff2) format('woff2');font-weight:300 800;font-display:swap}
+@font-face{font-family:'Bebas Neue';src:url(fonts/bebas.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(fonts/playfair.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(fonts/playfair-b.woff2) format('woff2');font-weight:700;font-display:swap}
+html,body,#root{height:100%;margin:0;background:#09090B;color:#FAFAFA;color-scheme:dark;overflow:hidden}
+body{font:13px/1.4 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+*{scrollbar-width:thin;scrollbar-color:#3a3a40 transparent;min-width:0}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:#3a3a40;border-radius:9px;border:2px solid #111113}::-webkit-scrollbar-corner{background:transparent}
+:focus-visible{outline:2px solid #8B5CF6;outline-offset:1px}
+button:disabled{cursor:not-allowed}
+input[type=range]{-webkit-appearance:none;appearance:none;height:16px;background:transparent;width:100%;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:linear-gradient(90deg,#8B5CF6 var(--p,50%),#34343a var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:11px;height:11px;margin-top:-4px;border-radius:50%;background:#FAFAFA;box-shadow:0 1px 3px #000}
+input[type=range]::-moz-range-track{height:3px;border-radius:3px;background:#34343a}input[type=range]::-moz-range-progress{height:3px;background:#8B5CF6}input[type=range]::-moz-range-thumb{width:11px;height:11px;border:0;border-radius:50%;background:#FAFAFA}
+input[type=color]{-webkit-appearance:none;border:0;padding:0;background:none}input[type=color]::-webkit-color-swatch-wrapper{padding:0}input[type=color]::-webkit-color-swatch{border:1px solid #3a3a40;border-radius:4px}
+input[type=number]{-moz-appearance:textfield}input[type=number]::-webkit-inner-spin-button{display:none}
+@layer components{
+.fld{@apply h-7 w-full rounded bg-bg border border-line px-2 text-xs text-ink placeholder:text-mut/70 hover:border-[#3a3a40] focus:border-acc focus:outline-none transition-colors}
+textarea.fld{@apply h-auto py-1.5 leading-relaxed resize-y}
+.lbl{@apply text-xs text-mut}.h1{@apply font-head text-[22px] leading-7 font-medium}.h2{@apply font-head text-[15px] leading-5 font-medium}
+.row{@apply flex items-center gap-2}.card{@apply bg-panel border border-line rounded-md}}
+.checker{background:repeating-conic-gradient(#141416 0 25%,#0d0d0f 0 50%) 0 0/18px 18px}
+@keyframes in{from{opacity:0;transform:translateY(5px)}}.anim-in{animation:in .16s ease-out}
+@keyframes spin{to{transform:rotate(1turn)}}.spin{animation:spin .9s linear infinite}
+.calm *,.calm{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(pointer:coarse){.tapx{min-height:36px;min-width:36px}}
